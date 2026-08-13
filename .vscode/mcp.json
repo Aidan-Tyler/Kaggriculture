@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "kaggle-token",
+      "description": "Enter your Kaggle API Token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "kaggle": {
+      "type": "http",
+      "url": "https://www.kaggle.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:kaggle-token}"
+      }
+    }
+  }
+}
